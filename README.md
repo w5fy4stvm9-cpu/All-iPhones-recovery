@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [3SENN](https://github.com/3SENN) project's [iphone-stuck-in-recovery-full-storage](https://github.com/3SENN/iphone-stuck-in-recovery-full-storage). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original CC0-1.0 license is kept unchanged.
+
 > **Credit:** This is a copy of the original work by **Senne** (GitHub: [3SENN](https://github.com/3SENN)), from [3SENN/iphone-stuck-in-recovery-full-storage](https://github.com/3SENN/iphone-stuck-in-recovery-full-storage). All credit for the original guide and patch goes to him. This copy is being developed further by Hamedo Dev (حميدو ديف). The original LICENSE (CC0 1.0 Universal) is kept unchanged.
 
 # Fix an iPhone stuck in Recovery mode after an update failed on full storage, without erasing it
